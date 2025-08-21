@@ -1,0 +1,8 @@
+Cuando termine el proyecto
+ejecuto npn run buid, esto me crea la carpeta \dist, que es la que tengo que subir a producción
+si ejecuto npm run preview, me carga un servidor que se ejecuta desde el código de esta carpeta \dist
+
+ahora vamos a subir el proyecto a netlify
+
+
+https://pokemon-hummingbird-80ebb9.netlify.app/
